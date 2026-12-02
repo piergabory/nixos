@@ -13,14 +13,7 @@ in
       swift
       swiftpm
       swift-format
-    ]
-    ++ lib.optionals isDarwin [
-      pkgs.darwin.xcode_27
     ];
-
-  home.file."Applications/Home Manager Apps/Xcode 26.6.app" = lib.mkIf isDarwin {
-    source = pkgs.darwin.xcode_26_6_Apple_silicon;
-  };
 
   programs.nixvim.plugins = {
     conform-nvim.settings = {
