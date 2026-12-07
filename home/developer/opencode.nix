@@ -12,6 +12,8 @@
 
   programs.opencode = {
     enable = true;
+    tui = lib.mkForce { };
+    cli.theme = "stylix";
     settings = {
       mcp.servers.github = {
         type = "remote";
