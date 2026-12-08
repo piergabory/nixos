@@ -84,8 +84,3 @@ owns the phone's `~/.local/bin/opencode` link, and adapts the pinned Stylix
 target to OpenCode 2's `cli.json`. Other machines retain the Nixpkgs package and
 desktop app. Droid's PRoot and activation workarounds also live under
 `configurations/linux/droid/`.
-
-`home/developer/hunk/default.nix`, imported by the shared OpenCode module, owns the global
-Hunk review skill, code-review communication guidance, and `hunk-review-open`
-launcher. The launcher reuses or opens a Hunk pane in the matching OpenCode
-Zellij tab without taking keyboard focus. This tooling is not company-specific.

@@ -68,7 +68,6 @@
     # Inline image rendering support; use image-capable buffers/markdown previews.
     image.enable = true;
 
-    # Git signs and hunk actions in the gutter; use :Gitsigns preview_hunk.
     gitsigns.enable = true;
 
     # Full-screen Git UI inside Neovim; use <leader>gg or :Neogit.
