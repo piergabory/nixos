@@ -30,6 +30,7 @@
       github-cli
       glab
       glab-tui
+      hunk
 
       (tokscale.overrideAttrs {
         doCheck = false;
