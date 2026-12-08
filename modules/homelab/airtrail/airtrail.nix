@@ -76,10 +76,18 @@ in
             Type = "oneshot";
             RemainAfterExit = true;
             ExecStart = pkgs.writeShellScript "podman-pod-airtrail-start" ''
-              ${pkgs.podman}/bin/podman pod exists airtrail ||\
+              set -eu
+              if ${pkgs.podman}/bin/podman pod exists airtrail; then
+                ${pkgs.podman}/bin/podman pod rm --force airtrail
+              fi
               ${pkgs.podman}/bin/podman pod create \
                 --name airtrail \
                 --publish ${cfg.host}:${toString cfg.port}:3000
+            '';
+            ExecStop = pkgs.writeShellScript "podman-pod-airtrail-stop" ''
+              if ${pkgs.podman}/bin/podman pod exists airtrail; then
+                ${pkgs.podman}/bin/podman pod rm --force airtrail
+              fi
             '';
           };
         };
