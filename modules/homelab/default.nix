@@ -11,6 +11,7 @@ in
     ./budget
     ./bulwark
     ./dawarich
+    ./freshrss
     ./home-assistant
     ./immich
     ./jellyfin
@@ -46,6 +47,7 @@ in
       airtrail.enable = true;
       bulwark-lite.enable = true;
       dawarich.enable = true;
+      freshrss.enable = true;
       immich.enable = true;
       jellyfin.enable = true;
       mastodon.enable = true;
