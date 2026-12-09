@@ -31,13 +31,35 @@ in
         engines = [
           {
             name = "duckduckgo";
+            disabled = true;
+          }
+          {
+            name = "duckduckgo web";
             disabled = false;
-            weight = 1.5;
+          }
+          {
+            name = "qwant";
+            disabled = false;
+          }
+          {
+            name = "bing";
+            disabled = false;
           }
           {
             name = "brave";
-            disabled = false;
-            weight = 1.0;
+            disabled = true;
+          }
+          {
+            name = "brave.images";
+            disabled = true;
+          }
+          {
+            name = "brave.videos";
+            disabled = true;
+          }
+          {
+            name = "brave.news";
+            disabled = true;
           }
         ];
 
