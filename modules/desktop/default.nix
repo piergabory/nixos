@@ -28,6 +28,7 @@ in
         enable = true;
       };
       xwayland.enable = true;
+      kdeconnect.enable = true;
     };
 
     environment.systemPackages = with pkgs; [
