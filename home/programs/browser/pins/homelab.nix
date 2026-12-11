@@ -53,10 +53,15 @@ in
         url = "https://dav.${homelabDomain}/radicale/.web/";
         position = position + 11;
       };
+      "RSS Aggregator" = {
+        id = "homelab_freshrss";
+        url = "https://feeds.${homelabDomain}/i/";
+        position = position + 12;
+      };
       "Home Page" = {
         id = "domain_homepage";
         url = "https://www.${homelabDomain}";
-        position = position + 12;
+        position = position + 13;
       };
     };
   };
