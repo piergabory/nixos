@@ -24,7 +24,7 @@ in
       profiles.default = {
         search = {
           force = true;
-          default = "Pierr";
+          default = "google";
           engines.Pierr.urls = [
             {
               template = "https://search.pierr.re/search?q={searchTerms}&language=all";
