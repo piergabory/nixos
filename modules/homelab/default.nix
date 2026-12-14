@@ -1,4 +1,4 @@
-{ config, lib, ... }:
+{ config, lib, inputs, ... }:
 with lib;
 
 let
@@ -27,6 +27,7 @@ in
     ./offsite-access
     ./postfix.nix
     ./goaccess.nix
+    ./plmail.nix
   ];
 
   options.modules.homelab = {
@@ -56,6 +57,7 @@ in
       postfix.enable = true;
       minecraft-server.enable = true;
       searx.enable = true;
+      plmail.enable = true;
 
       goaccess = {
         enable = true;

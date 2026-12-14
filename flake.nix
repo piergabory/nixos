@@ -57,6 +57,11 @@
         home-manager.follows = "home-manager";
       };
     };
+
+    plmail = {
+      url = "github:piergabory/plmail-flake";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
