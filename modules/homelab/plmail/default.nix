@@ -8,11 +8,12 @@ in
 {
   imports = [
     inputs.plmail.nixosModules.default
+    ./auth.nix
   ];
 
   config = mkIf cfg.enable {
-      services.plmail = {
-        environment = {
+    services.plmail = {
+      environment = {
         APP_PUBLIC_URL = "https://mail.${lab.domain}";
         TRUSTED_PROXIES = "127.0.0.1,::1";
       };

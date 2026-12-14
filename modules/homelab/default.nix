@@ -27,7 +27,7 @@ in
     ./offsite-access
     ./postfix.nix
     ./goaccess.nix
-    ./plmail.nix
+    ./plmail
   ];
 
   options.modules.homelab = {

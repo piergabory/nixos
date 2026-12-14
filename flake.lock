@@ -305,11 +305,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797128794,
-        "narHash": "sha256-amLPYDVKrfowdE02xQ+YUFSn2QRn4NUXAwZWQIaOyL4=",
+        "lastModified": 1797252359,
+        "narHash": "sha256-22TZjBtGy9roGhrz1kd/8Q8opk70P/y2jgX/uFmaJ30=",
         "owner": "nix-darwin",
         "repo": "nix-darwin",
-        "rev": "0f13334274c6c670d300fbe7d1fef7d806e43465",
+        "rev": "d49c4bc6b6e59b49a0096e8b3c53346c9d9af18a",
         "type": "github"
       },
       "original": {
@@ -552,11 +552,11 @@
         "plmail": "plmail_2"
       },
       "locked": {
-        "lastModified": 1797243302,
-        "narHash": "sha256-PgmZoSHJ31sMcQWssoRxEm7UMAAePrl6S9BcFeExx1c=",
+        "lastModified": 1797252217,
+        "narHash": "sha256-NC6Iou/XJ0ZHskNbPsxg4lbtoIdIvStGh4YDBFRo1uA=",
         "owner": "piergabory",
         "repo": "plmail-flake",
-        "rev": "e474ebafba4deb2a8fa04205aa6647f634deaccd",
+        "rev": "889aeffca6cb2671d3eea98399a1214e4493a07a",
         "type": "github"
       },
       "original": {
@@ -787,11 +787,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797212259,
-        "narHash": "sha256-owhEoFWrLI15Dt1xsWtZ+iDBd4CzAY5841ZTpQO76M8=",
+        "lastModified": 1797252028,
+        "narHash": "sha256-/tFphnjHXdKjb6XLd2rfeewMJLj57N2/gJnGTYvIqwc=",
         "owner": "0xc000022070",
         "repo": "zen-browser-flake",
-        "rev": "ccce4d72ded1ed2fd1d471dc1f80eab6a89ee059",
+        "rev": "f9329a75d21aa2437f3d5364342e0c6130981aa0",
         "type": "github"
       },
       "original": {

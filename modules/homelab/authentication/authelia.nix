@@ -79,6 +79,12 @@ in
   };
 
   config = mkIf cfg.enable {
+    # settingsFiles uses a stable /run path, so track the encrypted source to
+    # restart Authelia when client registrations change.
+    systemd.services.authelia-main.restartTriggers = [
+      (builtins.path { path = config.age.secrets.oidc-clients.file; name = "authelia-oidc-clients.age"; })
+    ];
+
     services.authelia.instances.main = {
       enable = true;
 
