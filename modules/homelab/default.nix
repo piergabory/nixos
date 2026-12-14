@@ -9,7 +9,6 @@ in
     ./airtrail
     ./authentication
     ./budget
-    ./bulwark
     ./dawarich
     ./freshrss
     ./home-assistant
@@ -45,7 +44,6 @@ in
     services = {
       actual.enable = true;
       airtrail.enable = true;
-      bulwark-lite.enable = true;
       dawarich.enable = true;
       freshrss.enable = true;
       immich.enable = true;
