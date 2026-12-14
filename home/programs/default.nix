@@ -18,15 +18,6 @@ with lib;
       obsidian.enable = true;
       zellij.enable = true;
 
-      thunderbird = {
-        enable = true;
-        languagePacks = [
-          "en-US"
-          "en-UK"
-          "fr"
-        ];
-      };
-
       foot = mkIf pkgs.stdenv.hostPlatform.isLinux {
         enable = true;
         server.enable = true;

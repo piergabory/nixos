@@ -12,7 +12,6 @@
     ./droid.nix
   ]
   ++ lib.optionals (!isDroid) [
-    ./accounts
     ./programs
     ./music.nix
     ./xdg.nix
