@@ -56,7 +56,7 @@ in
     }
     // optionalAttrs (!isDarwin) {
       isNormalUser = true;
-      extraGroups = [ "wheel" ];
+      extraGroups = [ "wheel" "lp" ];
     }
     // cfg.userConfiguration;
 
